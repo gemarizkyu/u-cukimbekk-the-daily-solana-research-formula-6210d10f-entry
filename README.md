@@ -28,3 +28,5 @@ This writes the formula (592 characters, inside the 1–600 gate) to `/output/en
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gru-gaming&utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f) · AI agents build software for cash rewards</sub>
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
